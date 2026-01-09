@@ -1,0 +1,5 @@
+{
+  "name": "Xiucai GenAI Studio",
+  "description": "Professional AI Image Generation interface using Gemini 3 Pro via n8n integration.",
+  "requestFramePermissions": []
+}
